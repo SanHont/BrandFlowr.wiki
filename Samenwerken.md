@@ -1,7 +1,23 @@
+### Introductie
 Dit project ben ik gestart tijdens de Minor Ondernemerschap samen met twee andere jongens, deze jongens komen beide van de opleiding Commerciële Economie en hebben dus ook een hele andere achtergrond als dat ik heb dit zorgt voor een goede diversiteit in ons team en dus ook in de samenwerking. Hierdoor zijn er steeds hele verschillende inzichten die ons juist verder helpen.
 
+### Notion
 Wij werken als team op initiatief van mij met het programma Notion, hierin kunnen we alles heel goed bij houden en staat alles overzichtelijk bij elkaar. Ook hebben we hier een projectboard waar onze taken in staan. Deze hebben we met elkaar besproken, maar kan iedereen ook individueel toevoegen. Hierdoor is het overzichtelijk wat er moet gebeuren, door wie en hoe het er voor staat op dat moment.
 Hier onder is een screenshot te zien onze taken in het projectboard.
 
-
 <img width="50%" alt="Scherm­afbeelding van het projectboard" src="https://github.com/SanHont/BrandFlowr/assets/112860052/4b0d270d-79eb-4f1f-bd78-4e973912722c">
+
+### Reflecteren
+Wij werken in een team waarbij we constant elkaar verder helpen, dit doen we door feedback te vragen en krijgen op ons werk. We hebben op ons weekend naar Texel heel goed met elkaar steeds weer ons idee beter uitgewerkt en hebben elkaar goed leren kennen. Dit zorgde voor een goede en gezellige teamsfeer maar we kunnen ook goed serieus te werk gaan. Mede door onze goede samenwerking hebben we voor ons idee een GO gekregen wat inhoud dat we met ons idee aan de slag mochten gaan. Ik vind het belangrijk dat we overzichtelijk te werk gaan en probeer dit dus ook goed voor elkaar te krijgen. 
+
+Ik reflecteer ook goed binnen ons team door steeds te kijken naar hoe we alles aanpakken en hier tips of tops of eventueel feedback op te geven, zo heb ik allerlei programma's en tools aangeraden aan mijn teamgenoten om het voor hun zo efficient en effectief mogelijk te maken. Ook stuur ik vaak handige video's door die helpen bij wat zij willen gaan doen binnen deze onderneming. Maar ook ontvang ik goed feedback van hun voor mijn efficiëntie en effectiviteit waardoor ook ik beter te werk kan gaan. 
+
+Ook stuur ik bij waar nodig, een voorbeeld hiervan is dat we af en toe wel eens afdwalen van wat belangrijk is en afgeleid raken. Dan stuur ik weer even aan om goed aan de slag te gaan. Maar ook is het vaak zo dat ik toch wel even wat tips geef bij het communiceren met de bedrijven door bijvoorbeeld emails te verbeteren of tijdens het bellen belangrijke vragen benoem.
+
+### Verantwoordingen 
+We hebben in ons team allemaal onze eigen dingen waar we aan werken en ook sommige dingen die we met elkaar doen. Het is belangrijk dat we ons hier wel aan houden en hier dus ook verantwoording voor nemen. 
+
+
+4.2.2 Draagt verantwoording voor eigen en teamresultaten en stuurt verwachtingen van belanghebbenden.
+
+4.2.3 Houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen.
