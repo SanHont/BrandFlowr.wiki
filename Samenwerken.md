@@ -1,11 +1,12 @@
 ### Introductie
+<img width="30%" align="right" alt="Scherm­afbeelding van het projectboard" src="https://github.com/SanHont/BrandFlowr/assets/112860052/4b0d270d-79eb-4f1f-bd78-4e973912722c">
 Dit project ben ik gestart tijdens de Minor Ondernemerschap samen met twee andere jongens, deze jongens komen beide van de opleiding Commerciële Economie en hebben dus ook een hele andere achtergrond als dat ik heb dit zorgt voor een goede diversiteit in ons team en dus ook in de samenwerking. Hierdoor zijn er steeds hele verschillende inzichten die ons juist verder helpen.
 
 ### Notion
 Wij werken als team op initiatief van mij met het programma Notion, hierin kunnen we alles heel goed bij houden en staat alles overzichtelijk bij elkaar. Ook hebben we hier een projectboard waar onze taken in staan. Deze hebben we met elkaar besproken, maar kan iedereen ook individueel toevoegen. Hierdoor is het overzichtelijk wat er moet gebeuren, door wie en hoe het er voor staat op dat moment.
-Hier onder is een screenshot te zien onze taken in het projectboard.
+Hier rechts is een screenshot te zien onze taken in het projectboard.
 
-<img width="50%" alt="Scherm­afbeelding van het projectboard" src="https://github.com/SanHont/BrandFlowr/assets/112860052/4b0d270d-79eb-4f1f-bd78-4e973912722c">
+
 
 ### Reflecteren
 Wij werken in een team waarbij we constant elkaar verder helpen, dit doen we door feedback te vragen en krijgen op ons werk. We hebben op ons weekend naar Texel heel goed met elkaar steeds weer ons idee beter uitgewerkt en hebben elkaar goed leren kennen. Dit zorgde voor een goede en gezellige teamsfeer maar we kunnen ook goed serieus te werk gaan. Mede door onze goede samenwerking hebben we voor ons idee een GO gekregen wat inhoud dat we met ons idee aan de slag mochten gaan. Ik vind het belangrijk dat we overzichtelijk te werk gaan en probeer dit dus ook goed voor elkaar te krijgen. 
