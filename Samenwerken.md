@@ -17,7 +17,9 @@ Ik reflecteer ook goed binnen ons team door steeds te kijken naar hoe we alles a
 Ook stuur ik bij waar nodig, een voorbeeld hiervan is dat we af en toe wel eens afdwalen van wat belangrijk is en afgeleid raken. Dan stuur ik weer even aan om goed aan de slag te gaan. Maar ook is het vaak zo dat ik toch wel even wat tips geef bij het communiceren met de bedrijven door bijvoorbeeld emails te verbeteren of tijdens het bellen belangrijke vragen benoem.
 
 ### Verantwoordingen 
-We hebben in ons team allemaal onze eigen dingen waar we aan werken en ook sommige dingen die we met elkaar doen. Het is belangrijk dat we ons hier wel aan houden en hier dus ook verantwoording voor nemen. 
+We hebben in ons team allemaal onze eigen dingen waar we aan werken en ook sommige dingen die we met elkaar doen. Het is belangrijk dat we ons hier wel aan houden en hier dus ook verantwoording voor nemen. We hebben onze taken in een projectboard staan en hier werken we aan en ronden we ook goed af. Aan sommige hebben we ook een datum gehangen voor wanneer deze taak gedaan moet zijn, tot nu toe hebben we ons hier ook goed aan kunnen houden. 
+
+
 
 
 4.2.2 Draagt verantwoording voor eigen en teamresultaten en stuurt verwachtingen van belanghebbenden.
