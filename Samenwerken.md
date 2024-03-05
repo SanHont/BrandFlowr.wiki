@@ -1,5 +1,5 @@
 ### Introductie
-<img width="40%" align="right" alt="Scherm­afbeelding van het projectboard" src="https://github.com/SanHont/BrandFlowr/assets/112860052/4b0d270d-79eb-4f1f-bd78-4e973912722c">
+<img width="50%" align="right" alt="Scherm­afbeelding van het projectboard" src="https://github.com/SanHont/BrandFlowr/assets/112860052/4b0d270d-79eb-4f1f-bd78-4e973912722c">
 Dit project ben ik gestart tijdens de Minor Ondernemerschap samen met twee andere jongens, deze jongens komen beide van de opleiding Commerciële Economie en hebben dus ook een hele andere achtergrond als dat ik heb dit zorgt voor een goede diversiteit in ons team en dus ook in de samenwerking. Hierdoor zijn er steeds hele verschillende inzichten die ons juist verder helpen.
 
 ### Notion
