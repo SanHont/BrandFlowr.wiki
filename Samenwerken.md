@@ -17,8 +17,7 @@ Ook stuur ik bij waar nodig, een voorbeeld hiervan is dat we af en toe wel eens 
 ### Verantwoordingen 
 We hebben in ons team allemaal onze eigen dingen waar we aan werken en ook sommige dingen die we met elkaar doen. Het is belangrijk dat we ons hier wel aan houden en hier dus ook verantwoording voor nemen. We hebben onze taken in een projectboard staan en hier werken we aan en ronden we ook goed af. Aan sommige hebben we ook een datum gehangen voor wanneer deze taak gedaan moet zijn, zodat we ook met targets werken. Ik heb ook nog mijn eigen projectboard die ik probeer up to date te houden en waar alles voor de website in staat. 
 
-Mijn eigen verantwoordelijkheden zijn vooral het werken aan onze website en onze eigen social media, deze taken heb ik op mij genomen omdat ik daar wel goed in ben en het ook leuk vind om hier mee bezig te zijn. 
-
+Mijn eigen verantwoordelijkheden zijn vooral het werken aan onze website en onze eigen social media, deze taken heb ik op mij genomen omdat ik daar wel goed in ben en het ook leuk vind om hier mee bezig te zijn. Ik vind het belangrijk dat we ons wel aan de planning houden en daarom zorg ik er voor dat ik mijn taken altijd probeer af te hebben op mijn datum waarop ik een deadline heb geplaatst. Ik vind het dan ook belangrijk dat ik wel iets netjes kan laten zien dus ik zorg er ook voor dat het dan niet is afgeraffeld of niet compleet is. Maar ook voor teamresultaten draag ik verantwoording, dit doe ik door bijvoorbeeld gezamenlijke opdrachten wel af te maken mocht dat nog niet gedaan zijn. We hebben bijvoorbeeld in de minor elke week bepaalde opdrachten die we als team moeten maken en hier werken we dan ook samen aan, maar mocht dat toch niet helemaal toptijd af te lijken zijn zet ik nog even een extra beentje bij om toch te zorgen dat het af komt.
 
 
 
