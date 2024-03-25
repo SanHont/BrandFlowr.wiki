@@ -7,5 +7,19 @@ Tijdens de analyse fase ben ik eerst begonnen met kijken naar wat we op onze web
 ## Ontwerpen
 Nadat we een beetje duidelijk hadden wat we in ieder geval op onze website wouden hebben staan ben ik gaan ontwerpen. Ik heb meerdere schetsen gemaakt om op inspiratie te komen. In deze schetsen zitten verschillende manieren waarop we iets wouden laten zien, bijvoorbeeld de vorm van het menu of de pagina indeling.
 
+### Branding
+#### Kleuren
+* Paars en Donkerpaars: We hebben voor paars en donkerpaars gekozen omdat we het belangrijk vinden om creatief te zijn en anders dan anderen. We geloven dat deze kleuren een gevoel van luxe en innovatie toevoegen aan ons merk, wat onze doelgroep aanspreekt die op zoek is naar een onderscheidende en verfijnde ervaring.
+
+* Geel: Geel is een vrolijke kleur die energie uitstraalt. We willen dat mensen zich blij voelen als ze naar onze website kijken, dus hebben we wat geel toegevoegd.
+
+* Licht Roze: Licht roze is een zachte en vriendelijke kleur. We willen dat mensen zich welkom voelen bij ons en dat ze weten dat we vriendelijk zijn.
+
+#### Lettertype
+
+* Stinger Variable: We hebben dit lettertype gekozen omdat het er modern uitziet en goed past bij wat we doen. Het ziet er professioneel uit maar ook een beetje speels, wat goed past bij onze stijl.
+Kort gezegd: we hebben deze kleuren en dit lettertype gekozen omdat we willen dat mensen weten dat we creatief, vriendelijk en professioneel zijn.
+
+
 ## Bouwen
 Ik ben vrij snel begonnen met het bouwen van de website, ik heb mijn website gebouwd in sveltekit. Ik ben te werk gegaan door meerdere componenten te maken zodat het goed overzichtelijk is 
