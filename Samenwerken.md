@@ -30,7 +30,7 @@ Het duidelijk communiceren binnen ons team zorgt ook voor een goede samenwerking
 ***
 
 ### Diversiteit 
-
+Ik heb dit project in een groep samen gewerkt met mensen 
 
 
 4.2.3 Houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen.
