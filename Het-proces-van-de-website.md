@@ -3,6 +3,8 @@ Tijdens de analyse fase ben ik eerst begonnen met kijken naar wat we op onze web
 
 <img src="https://github.com/SanHont/BrandFlowr/assets/112860052/2285a3d2-1e8f-40b3-8cf1-6f76f3d4a202"> 
 
+***
+
 ## Ontwerpen
 Nadat we een beetje duidelijk hadden wat we in ieder geval op onze website wouden hebben staan ben ik gaan ontwerpen. Ik heb meerdere schetsen gemaakt om op inspiratie te komen. In deze schetsen zitten verschillende manieren waarop we iets wouden laten zien, bijvoorbeeld de vorm van het menu of de pagina indeling.
 
@@ -19,7 +21,25 @@ Nadat we een beetje duidelijk hadden wat we in ieder geval op onze website woude
 
 * Montserrat: Voor onze titels en tekst heb ik gekozen voor Montserrat, dit heeft een hele zachte maar toch duidelijke look. Het is als tekst fijn leesbaar en voor de titels is het een mooie font.
 
+***
+
 ## Bouwen
 Ik ben vrij snel begonnen met het bouwen van de website, ik heb mijn website gebouwd in sveltekit. Ik ben te werk gegaan door meerdere componenten te maken zodat het goed overzichtelijk is 
 
+### Titel Component
+
+### Services Component
+
+### About Us Component
+
+### Footer Component 
+
+
+***
+
 ## Integreren
+
+
+***
+
+## Testen
