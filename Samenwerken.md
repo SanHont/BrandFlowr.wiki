@@ -30,6 +30,7 @@ Het duidelijk communiceren binnen ons team zorgt ook voor een goede samenwerking
 ***
 
 ### Diversiteit 
-4.2.2 Draagt verantwoording voor eigen en teamresultaten en stuurt verwachtingen van belanghebbenden.
+
+
 
 4.2.3 Houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen.
