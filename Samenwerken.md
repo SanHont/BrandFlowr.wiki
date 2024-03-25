@@ -12,10 +12,12 @@ Wij werken in een team waarbij we constant elkaar verder helpen, dit doen we doo
 
 Ik reflecteer ook goed binnen ons team door steeds te kijken naar hoe we alles aanpakken en hier tips of tops of eventueel feedback op te geven, zo heb ik allerlei programma's en tools aangeraden aan mijn teamgenoten om het voor hun zo efficient en effectief mogelijk te maken. Ook stuur ik vaak handige video's door die helpen bij wat zij willen gaan doen binnen deze onderneming. Maar ook ontvang ik goed feedback van hun voor mijn efficiëntie en effectiviteit waardoor ook ik beter te werk kan gaan. 
 
-Ook stuur ik bij waar nodig, een voorbeeld hiervan is dat we af en toe wel eens afdwalen van wat belangrijk is en afgeleid raken. Dan stuur ik weer even aan om goed aan de slag te gaan. Maar ook is het vaak zo dat ik toch wel even wat tips geef bij het communiceren met de bedrijven door bijvoorbeeld emails te verbeteren of tijdens het bellen belangrijke vragen benoem.
+Ook stuur ik bij waar nodig, een voorbeeld hiervan is dat we af en toe wel eens afdwalen van wat belangrijk is en afgeleid raken. Dan stuur ik weer even aan om goed aan de slag te gaan. Maar ook is het vaak zo dat ik toch wel even wat tips geef bij het communiceren met de bedrijven door bijvoorbeeld emails te verbeteren of tijdens het bellen belangrijke vragen benoem. En probeer ik ook regelmatig standups te houden, omdat ik heb gemerkt dat dat goed werkte tijdens de samenwerkingen op FDND.
 
 ### Verantwoordingen 
-We hebben in ons team allemaal onze eigen dingen waar we aan werken en ook sommige dingen die we met elkaar doen. Het is belangrijk dat we ons hier wel aan houden en hier dus ook verantwoording voor nemen. We hebben onze taken in een projectboard staan en hier werken we aan en ronden we ook goed af. Aan sommige hebben we ook een datum gehangen voor wanneer deze taak gedaan moet zijn, tot nu toe hebben we ons hier ook goed aan kunnen houden. 
+We hebben in ons team allemaal onze eigen dingen waar we aan werken en ook sommige dingen die we met elkaar doen. Het is belangrijk dat we ons hier wel aan houden en hier dus ook verantwoording voor nemen. We hebben onze taken in een projectboard staan en hier werken we aan en ronden we ook goed af. Aan sommige hebben we ook een datum gehangen voor wanneer deze taak gedaan moet zijn, zodat we ook met targets werken. Ik heb ook nog mijn eigen projectboard die ik probeer up to date te houden en waar alles voor de website in staat. 
+
+Mijn eigen verantwoordelijkheden zijn vooral het werken aan onze website en onze eigen social media, deze taken heb ik op mij genomen omdat ik daar wel goed in ben en het ook leuk vind om hier mee bezig te zijn. 
 
 
 
