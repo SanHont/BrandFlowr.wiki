@@ -22,3 +22,5 @@ Nadat we een beetje duidelijk hadden wat we in ieder geval op onze website woude
 
 ## Bouwen
 Ik ben vrij snel begonnen met het bouwen van de website, ik heb mijn website gebouwd in sveltekit. Ik ben te werk gegaan door meerdere componenten te maken zodat het goed overzichtelijk is 
+
+## Integreren
