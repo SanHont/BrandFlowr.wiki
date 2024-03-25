@@ -9,17 +9,16 @@ Nadat we een beetje duidelijk hadden wat we in ieder geval op onze website woude
 
 ### Branding
 #### Kleuren
-* Paars en Donkerpaars: We hebben voor paars en donkerpaars gekozen omdat we het belangrijk vinden om creatief te zijn en anders dan anderen. We geloven dat deze kleuren een gevoel van luxe en innovatie toevoegen aan ons merk, wat onze doelgroep aanspreekt die op zoek is naar een onderscheidende en verfijnde ervaring.
+* Groen en lichtgroen: Ik heb voor groen en lichtgroen/mint gekozen omdat deze kleuren mij aanspraken, het is een duidelijk sprekende kleur. De groene kleur wordt vaak geassocieerd met groei en positiviteit, ik geloof dat de bezoeker of klant gelijk een vertrouwd gevoel krijgt van deze kleuren en dan ook sneller geneigd is om met ons samen te gaan werken.
 
-* Geel: Geel is een vrolijke kleur die energie uitstraalt. We willen dat mensen zich blij voelen als ze naar onze website kijken, dus hebben we wat geel toegevoegd.
+* Crème/wit: Onze kleur wit is een hele zachte wit, dit is fijn om naar te kijken en ziet er heel strak uit. Ook past het goed bij onze andere kleuren wat zorgt voor een goed totaal plaatje.
 
-* Licht Roze: Licht roze is een zachte en vriendelijke kleur. We willen dat mensen zich welkom voelen bij ons en dat ze weten dat we vriendelijk zijn.
+* Donker Grijs: Donker grijs is een mooie moderne kleur, die ook een goed contrast heeft met de andere kleuren op onze website.
 
 #### Lettertype
+* Anton: Ik heb na meerdere fonts te overwegen toch gekozen voor Anton, deze heb ik gebruikt voor de titel zodra je op de website komt. Het ziet er heel modern en professioneel uit. Dit past ook goed bij onze stijl omdat wij ook houden van een moderne nette uitstraling. 
 
-* Stinger Variable: We hebben dit lettertype gekozen omdat het er modern uitziet en goed past bij wat we doen. Het ziet er professioneel uit maar ook een beetje speels, wat goed past bij onze stijl.
-Kort gezegd: we hebben deze kleuren en dit lettertype gekozen omdat we willen dat mensen weten dat we creatief, vriendelijk en professioneel zijn.
-
+* Montserrat: Voor onze titels en tekst heb ik gekozen voor Montserrat, dit heeft een hele zachte maar toch duidelijke look. Het is als tekst fijn leesbaar en voor de titels is het een mooie font.
 
 ## Bouwen
 Ik ben vrij snel begonnen met het bouwen van de website, ik heb mijn website gebouwd in sveltekit. Ik ben te werk gegaan door meerdere componenten te maken zodat het goed overzichtelijk is 
