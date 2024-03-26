@@ -2,3 +2,7 @@
 
 
 [Analyseren](https://github.com/SanHont/BrandFlowr/wiki/Het-proces-van-de-website#analyseren)
+[Ontwerpen](https://github.com/SanHont/BrandFlowr/wiki/Het-proces-van-de-website#ontwerpen)
+[Bouwen](https://github.com/SanHont/BrandFlowr/wiki/Het-proces-van-de-website#bouwen)
+[Integreren](https://github.com/SanHont/BrandFlowr/wiki/Het-proces-van-de-website#integreren)
+[Testen](https://github.com/SanHont/BrandFlowr/wiki/Het-proces-van-de-website#testen)
