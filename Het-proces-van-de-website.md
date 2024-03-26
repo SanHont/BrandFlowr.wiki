@@ -39,6 +39,9 @@ Ik ben vrij snel begonnen met het bouwen van de website, ik heb mijn website geb
 
 ## Integreren
 
+Toen de website af was wou ik de website ook graag live hebben, ik had via Strato een domein gekocht waar ook webhosting bij zat. Ik heb toen geprobeerd om de website hier online te krijgen en dat lukte toen helaas niet. Ik heb ruim een uur met de klantenservice aan de telefoon gezeten om toch te proberen dit opgelost te krijgen. 
+
+Het is uiteindelijk niet gelukt om het via Strato te doen en ben ik gaan kijken naar een andere manier om het toch voor elkaar te krijgen. Toen heb ik er voor
 
 ***
 
