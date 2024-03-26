@@ -18,6 +18,21 @@
 2. [4.2.2 Verantwoording](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#verantwoordingen)
 3. [4.2.3 Diversiteit](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#diversiteit)
 
+### [Communiceren](https://github.com/SanHont/BrandFlowr/wiki/Communiceren)
+1. [4.3.1]
+2. [4.3.2]
+3. [4.3.3]
+
+### [Probleemoplossend vermogen](https://github.com/SanHont/BrandFlowr/wiki/Probleemoplossend-vermogen)
+1. [4.4.1]
+2. [4.4.2]
+3. [4.4.3]
+
+### [Lerend vermogen](https://github.com/SanHont/BrandFlowr/wiki/Lerend-vermogen)
+1. [4.5.1]
+2. [4.5.2]
+3. [4.5.3]
+
 ## Overig
 1. [Stand-ups](https://github.com/SanHont/BrandFlowr/wiki/Standups)
 2. [Ontwikkeling in het vakgebied](https://github.com/SanHont/BrandFlowr/wiki/Ontwikkeling-in-het-vakgebied)
