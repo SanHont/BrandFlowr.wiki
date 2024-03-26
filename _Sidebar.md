@@ -17,3 +17,6 @@
 1. [4.2.1 Reflecteren](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#reflecteren)
 2. [4.2.2 Verantwoording](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#verantwoordingen)
 3. [4.2.3 Diversiteit](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#diversiteit)
+
+## Overig
+1. [Ontwikkeling in het vakgebied](https://github.com/SanHont/BrandFlowr/wiki/Ontwikkeling-in-het-vakgebied)
