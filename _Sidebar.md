@@ -8,5 +8,5 @@
 5. [Testen](https://github.com/SanHont/BrandFlowr/wiki/Het-proces-van-de-website#testen)
 
 ## Gedragscriteria
-1. [Methodisch Handelen](https://github.com/SanHont/BrandFlowr/wiki/Het-proces-van-de-website#analyseren)
-2. [Samenwerken](https://github.com/SanHont/BrandFlowr/wiki/Het-proces-van-de-website#ontwerpen)
+1. [Methodisch Handelen](https://github.com/SanHont/BrandFlowr/wiki/Methodisch-handelen)
+2. [Samenwerken](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken)
