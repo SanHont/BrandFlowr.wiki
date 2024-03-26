@@ -19,4 +19,5 @@
 3. [4.2.3 Diversiteit](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#diversiteit)
 
 ## Overig
-1. [Ontwikkeling in het vakgebied](https://github.com/SanHont/BrandFlowr/wiki/Ontwikkeling-in-het-vakgebied)
+1. [Stand-ups](https://github.com/SanHont/BrandFlowr/wiki/Standups)
+2. [Ontwikkeling in het vakgebied](https://github.com/SanHont/BrandFlowr/wiki/Ontwikkeling-in-het-vakgebied)
