@@ -14,8 +14,6 @@
 4.1.3
 
 ### [Samenwerken](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken)
-4.2.1 [Reflecteren](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#reflecteren)
-
-4.2.2 [Verantwoording](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#verantwoordingen)
-
-4.2.3 [Diversiteit](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#diversiteit)
+1. [4.2.1 Reflecteren](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#reflecteren)
+2. [4.2.2 Verantwoording](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#verantwoordingen)
+3. [4.2.3 Diversiteit](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#diversiteit)
