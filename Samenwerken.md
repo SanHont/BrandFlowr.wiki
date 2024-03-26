@@ -30,7 +30,12 @@ Het duidelijk communiceren binnen ons team zorgt ook voor een goede samenwerking
 ***
 
 ### Diversiteit 
-Ik heb dit project in een groep samen gewerkt met mensen 
+Ik heb dit project in een groep samen gewerkt met twee andere jongens, wij kenden elkaar nog niet zo goed en vonden het dus belangrijk om wel respectvol met elkaar om te gaan. We weten van elkaar dat we onze eigen sterke en wat minder sterke kanten hebben en houden ook rekening met het feit dat we een andere achtergrond hebben. Maar ook dat we andere ervaringen hebben of een ander perspectief op dingen kunnen hebben. Doordat we actief naar elkaar luisteren en open staan voor verschillende meningen van elkaar hebben wij voor elkaar een hele fijne samenwerking gemaakt waarin we ons allemaal gewaardeerd voelen.
+
+Ook houden we veel rekening met onze communicatiestijl zodat we elkaar niet afkraken maar dat we juist opbouwen of aanvullen. Op deze manier hebben we ook niet veel misverstanden en is het prettig om met elkaar te overleggen over bepaalde dingen. Doordat we bewust zijn van elkaars krachten en bepaalde grenzen 
+
+
+Door bewust te zijn van culturele verschillen en persoonlijke grenzen, bouwen we aan een hecht team waarin diversiteit wordt gezien als een bron van kracht en innovatie.
 
 
 4.2.3 Houdt rekening met diversiteit binnen teams en handelt respectvol naar anderen.
