@@ -9,9 +9,9 @@
 
 ## Gedragscriteria
 ### [Methodisch Handelen](https://github.com/SanHont/BrandFlowr/wiki/Methodisch-handelen)
-4.1.1  
-4.1.2
-4.1.3
+1. [4.1.1]
+2. [4.1.2]
+3. [4.1.3]
 
 ### [Samenwerken](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken)
 1. [4.2.1 Reflecteren](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#reflecteren)
