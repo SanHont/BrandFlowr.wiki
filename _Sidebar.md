@@ -36,3 +36,4 @@
 ## Overig
 1. [Stand-ups](https://github.com/SanHont/BrandFlowr/wiki/Standups)
 2. [Ontwikkeling in het vakgebied](https://github.com/SanHont/BrandFlowr/wiki/Ontwikkeling-in-het-vakgebied)
+3. [Coachcafe op Texel](https://github.com/SanHont/BrandFlowr/wiki/Coachcafe-op-Texel)
