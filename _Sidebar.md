@@ -9,7 +9,7 @@
 
 ## Gedragscriteria
 ### [Methodisch Handelen](https://github.com/SanHont/BrandFlowr/wiki/Methodisch-handelen)
-1. [4.1.1]
+1. [4.1.1 Efficiënt en effectief volgens de DLC](https://github.com/SanHont/BrandFlowr/wiki/Methodisch-handelen#efficiënt-en-effectief-volgens-de-dlc)
 2. [4.1.2]
 3. [4.1.3]
 
