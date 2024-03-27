@@ -9,6 +9,9 @@ Tijdens de analyse fase ben ik eerst begonnen met kijken naar wat we op onze web
 Nadat we een beetje duidelijk hadden wat we in ieder geval op onze website wouden hebben staan ben ik gaan ontwerpen. Ik heb meerdere schetsen gemaakt om op inspiratie te komen. In deze schetsen zitten verschillende manieren waarop we iets wouden laten zien, bijvoorbeeld de vorm van het menu of de pagina indeling.
 
 ### Branding
+
+Ik heb de taak op mij genomen om voor ons bedrijf de branding te doen en bepaalde ontwerp keuzes te maken. Dit komt omdat ik hier al veel meer ervaring mee heb en ik het ook leuk vind om te doen, natuurlijk overleg ik wel maar ik neem hier wel het initiatief en de leiding voor.
+
 #### Kleuren
 * Groen en lichtgroen: Ik heb voor groen en lichtgroen/mint gekozen omdat deze kleuren mij aanspraken, het is een duidelijk sprekende kleur. De groene kleur wordt vaak geassocieerd met groei en positiviteit, ik geloof dat de bezoeker of klant gelijk een vertrouwd gevoel krijgt van deze kleuren en dan ook sneller geneigd is om met ons samen te gaan werken.
 
@@ -20,6 +23,12 @@ Nadat we een beetje duidelijk hadden wat we in ieder geval op onze website woude
 * Anton: Ik heb na meerdere fonts te overwegen toch gekozen voor Anton, deze heb ik gebruikt voor de titel zodra je op de website komt. Het ziet er heel modern en professioneel uit. Dit past ook goed bij onze stijl omdat wij ook houden van een moderne nette uitstraling. 
 
 * Montserrat: Voor onze titels en tekst heb ik gekozen voor Montserrat, dit heeft een hele zachte maar toch duidelijke look. Het is als tekst fijn leesbaar en voor de titels is het een mooie font.
+
+#### Ons icoon
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/32721396-8638-4a75-9778-425a8a0f8632" width="20%">
+
+Ik heb er voor gekozen om voor ons bedrijf dit icoon te gebruiken, het is een soort golfje wat te linken is aan een soort "flow" ik vond dit wel toepasselijk aangezien wij natuurlijk ook BrandFlowr heten. 
+
 
 ***
 
