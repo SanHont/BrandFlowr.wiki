@@ -7,5 +7,3 @@ Aan het begin van de minor hadden wij de mogelijkheid gekregen om mee te doen aa
 
 Verder heb ik bij branding ook duidelijk mijn keuzes uitgelegd waarom ik bijvoorbeeld voor de kleuren, de fonts of ons icoon heb gekozen. Ik heb ook meerdere ontwerpen gepresenteerd aan mijn groepje en vervolgens duidelijk uitgelegd waarom ik ergens voor heb gekozen. Ik had als optie in gedachten om als eerste gezicht op de website misschien een menu balk te maken. Later heb ik toch gekozen voor een grote titel met animatie en onderbouwd waarom. Dit is een interessante binnenkomst en geeft een moderne uitstraling in plaats van een ouderwetse navigatie balk.
 
-
-presenteert en onderbouwt op overtuigende wijze ontwerpkeuzes, eigen ideeën en producten passend bij het publiek.
