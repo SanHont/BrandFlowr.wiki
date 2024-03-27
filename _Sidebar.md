@@ -19,7 +19,7 @@
 3. [4.2.3 Diversiteit](https://github.com/SanHont/BrandFlowr/wiki/Samenwerken#diversiteit)
 
 ### [Communiceren](https://github.com/SanHont/BrandFlowr/wiki/Communiceren)
-1. [4.3.1]
+1. [4.3.1](https://github.com/SanHont/BrandFlowr/wiki/Coachcafe-op-Texel)
 2. [4.3.2]
 3. [4.3.3]
 
