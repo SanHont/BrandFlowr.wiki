@@ -7,3 +7,11 @@ Aan het begin van de minor hadden wij de mogelijkheid gekregen om mee te doen aa
 
 Verder heb ik bij branding ook duidelijk mijn keuzes uitgelegd waarom ik bijvoorbeeld voor de kleuren, de fonts of ons icoon heb gekozen. Ik heb ook meerdere ontwerpen gepresenteerd aan mijn groepje en vervolgens duidelijk uitgelegd waarom ik ergens voor heb gekozen. Ik had als optie in gedachten om als eerste gezicht op de website misschien een menu balk te maken. Later heb ik toch gekozen voor een grote titel met animatie en onderbouwd waarom. Dit is een interessante binnenkomst en geeft een moderne uitstraling in plaats van een ouderwetse navigatie balk.
 
+Ook heb ik nog tijdens het ontwikkelingsproces regelmatig mijn werk laten zien aan passend publiek en van deze mensen feedback verzameld. Deze feedback heb ik gebruikt om mijn ontwerp keuzes te onderbouwen en aan te passen aan de behoeften van het publiek. Bijvoorbeeld ook bij het maken van onze eigen social media posts, hier heb ik vaak aan andere mensen van de minor of vrienden hun mening gevraagd en hier dan ook wat mee gedaan. Een voorbeeld hiervan is de layout voor een van mijn social media posts, het ging hier om de grootte van de vlekken wat deze mensen dachten dat het beste zou zijn. Ik had 3 groottes gemaakt en uit eindelijk kwamen we er uit dat de middelste maat het beste was. 
+
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/0a536ad3-1031-4a60-9d1b-b2e79b51575a" width="20%">
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/2a3b2072-81f3-46c9-b3d4-0983bff21a0c" width="20%">
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/18cf8f31-e13d-49d6-88c5-31585c138359" width="20%">
+
+
+
