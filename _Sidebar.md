@@ -20,7 +20,7 @@
 
 ### [Communiceren](https://github.com/SanHont/BrandFlowr/wiki/Communiceren)
 1. [4.3.1 Coachcafe op Texel](https://github.com/SanHont/BrandFlowr/wiki/Coachcafe-op-Texel)
-2. [4.3.2]
+2. [4.3.2 Branding & prototype party](https://github.com/SanHont/BrandFlowr/assets/112860052/5a25a80d-2426-43c2-85a7-143644f81632)
 3. [4.3.3]
 
 ### [Probleemoplossend vermogen](https://github.com/SanHont/BrandFlowr/wiki/Probleemoplossend-vermogen)
