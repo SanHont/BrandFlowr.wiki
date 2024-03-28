@@ -25,11 +25,12 @@ Omdat we bij FDND altijd een kampvuur sessie hielden en ik dit wel een goede ref
 
 Hier is de kampvuursessie met elkaar:
 
-<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/122d115f-becf-4c9c-b813-b7bcbcf5ff9b" width="80%">
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/7023cd88-8bee-4d5b-9365-bc0ac6908642" width="80%">
+<img width="758" alt="Scherm­afbeelding 2024-03-28 om 15 38 01" src="">
 
 En hier is mijn stukje uitvergroot:
 
-<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/baf58add-f579-4f36-acdb-4fdb3d2353af" width="35%">
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/09b9b3de-8bea-45aa-ab89-7a97046b220b" width="35%">
 
 
 
