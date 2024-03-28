@@ -14,4 +14,5 @@ Ook heb ik nog tijdens het ontwikkelingsproces regelmatig mijn werk laten zien a
 <img src="https://github.com/SanHont/BrandFlowr/assets/112860052/18cf8f31-e13d-49d6-88c5-31585c138359" width="20%">
 
 
+### Documenteren en voortgang bespreken
 
