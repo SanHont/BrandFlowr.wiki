@@ -15,4 +15,8 @@ Ook heb ik nog tijdens het ontwikkelingsproces regelmatig mijn werk laten zien a
 
 
 ### Documenteren en voortgang bespreken
+Ik heb deze afgelopen 10 weken mijn werk nauwkeurig gedocumenteerd, ik heb overal netjes alles bijgehouden en heb mijn best gedaan om het op een professionele manier te documenteren, dit is naar mijn idee goed gelukt. Ik heb ook mijn best gedaan om duidelijk te reageren op feedback, zoals bijvoorbeeld [hier in deze issue van Sascha](https://github.com/SanHont/BrandFlowr/issues/1) op deze manier hoop ik ook dat het allemaal duidelijk is voor de mensen die het moeten lezen. 
 
+Ook heb ik een heel overzichtelijk projectboard gemaakt, hierin heb ik al mijn taken verschillende labels gegeven. Dit helpt bij het overzichtelijk maken van het projectboard en ook behoord dit tot een professionele manier van documenteren. Dit heeft mij een beter en duidelijker inzicht gegeven in wat er nog allemaal moet gebeuren en waar ik ook nog aan kan gaan werken. 
+
+Verder heb ik ook mijn voortgang regelmatig besproken, dit heb ik gedaan door middel van standups, een kampvuursessie en ook door assessments in de minor. Op deze momenten wordt er goed gekeken naar hoe het tot nu toe gaat en waar er aan gewerkt kan worden, er wordt echt gekeken naar de voortgang die tot nu toe is gemaakt binnen deze minor of binnen het team.
