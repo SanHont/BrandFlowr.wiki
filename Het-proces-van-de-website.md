@@ -8,6 +8,17 @@ Tijdens de analyse fase ben ik eerst begonnen met kijken naar wat we op onze web
 ## Ontwerpen
 Nadat we een beetje duidelijk hadden wat we in ieder geval op onze website wouden hebben staan ben ik gaan ontwerpen. Ik heb meerdere schetsen gemaakt om op inspiratie te komen. In deze schetsen zitten verschillende manieren waarop we iets wouden laten zien, bijvoorbeeld de vorm van het menu of de pagina indeling.
 
+#### Low-fi schetsen
+Ik heb op papier een aantal schetsen gemaakt, dit zijn wel low-fi schetsen die mij inspiratie gave over wat ik ongeveer zou willen op mijn website. Ik heb hier snel een idee geschetst en vervolgens ook in andere schermmaten getekend zodat ik ook een responsieve design zou hebben.
+
+<img src="">
+
+#### High-fi schetsen
+Ook heb ik high-fi schetsen gemaakt in Figma, ik heb hier verschillende maten gebruikt zodat ik ook gelijk een responsive design zou hebben. Ik heb deze schetsen uiteindelijk ook echt nagemaakt in code. 
+
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/d1e96537-c068-4117-b98e-c5903a1bad2e">
+
+
 ### Branding
 
 Ik heb de taak op mij genomen om voor ons bedrijf de branding te doen en bepaalde ontwerp keuzes te maken. Dit komt omdat ik hier al veel meer ervaring mee heb en ik het ook leuk vind om te doen, natuurlijk overleg ik wel maar ik neem hier wel het initiatief en de leiding voor.
