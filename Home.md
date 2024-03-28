@@ -29,7 +29,7 @@
 ### [Lerend vermogen](https://github.com/SanHont/BrandFlowr/wiki/Lerend-vermogen)
 1. [4.5.1]
 2. [4.5.2]
-3. [4.5.3]
+3. [4.5.3 Kampvuursessie](https://github.com/SanHont/BrandFlowr/wiki/Lerend-vermogen#kampvuursessie)
 
 ## Overig
 1. [Stand-ups](https://github.com/SanHont/BrandFlowr/wiki/Standups)
