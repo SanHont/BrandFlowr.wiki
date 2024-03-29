@@ -49,6 +49,15 @@ Ik heb de taak op mij genomen om voor ons bedrijf de branding te doen en bepaald
 
 Ik heb er voor gekozen om voor ons bedrijf dit icoon te gebruiken, het is een soort golfje wat te linken is aan een soort "flow" ik vond dit wel toepasselijk aangezien wij natuurlijk ook BrandFlowr heten. 
 
+#### Ons logo
+Ik heb tijdens het ontwerpen van ons logo een aantal verschillende ideeën gehad, van links naar rechts is hoe het proces is verlopen. Ik had eerst heel simpel in gedachten om in ons logo gewoon onze naam te zetten. Toen had ik hier feedback op gevraagd en was het best saai, dus ben ik gaan experimenteren met een andere achtergrond en andere fonts. Dit was het ook niet echt en toen ben ik ons icoon gaan ontwerpen en heb ik vervolgens gekozen om deze samen te voegen voor ons definitieve logo.
+
+
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/d7e032c8-6615-4a52-af29-9e385465711d" width="19%">
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/f78fda3e-dd64-4bda-886e-fdee9a337ec6" width="19%">
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/39bbae04-f989-4362-bf57-ba74720a1f48" width="19%">
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/6f881eba-c41b-4e9c-806d-09c258cec4fa" width="19%">
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/4b8259f6-ad8a-4dbc-9e92-c84835b766d4" width="19%">
 
 ***
 
