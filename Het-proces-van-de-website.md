@@ -15,7 +15,7 @@ Ik heb op papier een aantal schetsen gemaakt, dit zijn wel low-fi schetsen die m
 <img src="https://github.com/SanHont/BrandFlowr/assets/112860052/608afd54-57c7-49c1-9958-ecdc5f495b7b" width="30%">
 <img src="https://github.com/SanHont/BrandFlowr/assets/112860052/80208e05-9823-4b20-a06d-4bc2c2062be8" width="30%">
 <img src="https://github.com/SanHont/BrandFlowr/assets/112860052/e38629e8-cc8e-45e0-b023-04bc89f3d29e" width="30%">
-<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/48c63248-c7a4-489b-b793-ae58b62e670c" width="30%">
+
 
 #### High-fi schetsen
 Ook heb ik high-fi schetsen gemaakt in Figma, ik heb hier verschillende maten gebruikt zodat ik ook gelijk een responsive design zou hebben. Ik heb deze schetsen uiteindelijk ook echt nagemaakt in code. 
