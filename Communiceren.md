@@ -2,6 +2,8 @@
 Voor 4.3.1 heb ik verteld over het coachcafe op Texel en de gesprekken die we hier hebben gehad.
 Dit is terug te lezen in deze wiki over het [CoachCafe](https://github.com/SanHont/BrandFlowr/wiki/Coachcafe-op-Texel)
 
+***
+
 ### Prototype party & branding
 Aan het begin van de minor hadden wij de mogelijkheid gekregen om mee te doen aan een prototype party, hierbij kon je een soort stand bouwen waar je met mensen kon gaan praten over jou startup. Hier wouden wij graag aan mee doen om ook hier weer veel van te kunnen leren. We hadden onze stand gebouwd en zijn toen aan de geïnteresseerde die naar ons toe kwamen gaan presenteren wat wij gaan doen hier heb ik ook een paar keer ons idee gepresenteerd en vervolgens vragen beantwoord en onderbouwt. Zoals bijvoorbeeld het kiezen van ons icoon (het golfje) of onze kleuren. Waarom we hier voor hebben gekozen staat ook in de wiki bij [branding](https://github.com/SanHont/BrandFlowr/wiki/Het-proces-van-de-website#branding) dit laat zien dat ik eigen ideeën en producten presenteer en onderbouw op een overtuigende wijze. 
 
@@ -13,6 +15,7 @@ Ook heb ik nog tijdens het ontwikkelingsproces regelmatig mijn werk laten zien a
 <img src="https://github.com/SanHont/BrandFlowr/assets/112860052/2a3b2072-81f3-46c9-b3d4-0983bff21a0c" width="20%">
 <img src="https://github.com/SanHont/BrandFlowr/assets/112860052/18cf8f31-e13d-49d6-88c5-31585c138359" width="20%">
 
+***
 
 ### Documenteren en voortgang bespreken
 Ik heb deze afgelopen 10 weken mijn werk nauwkeurig gedocumenteerd, ik heb overal netjes alles bijgehouden en heb mijn best gedaan om het op een professionele manier te documenteren, dit is naar mijn idee goed gelukt. Ik heb ook mijn best gedaan om duidelijk te reageren op feedback, zoals bijvoorbeeld [hier in deze issue van Sascha](https://github.com/SanHont/BrandFlowr/issues/1) op deze manier hoop ik ook dat het allemaal duidelijk is voor de mensen die het moeten lezen. 
