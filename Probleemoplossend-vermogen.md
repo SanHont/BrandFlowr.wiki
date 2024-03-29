@@ -1,6 +1,8 @@
 ### Animatie verzoek
 
 
+***
+
 ### Gedachten schetsen
 Ik heb in de ontwerp fase van dit project veel geschetst, niet alleen heb ik voor de website dingen geschetst maar ook voor ons [logo](https://github.com/SanHont/BrandFlowr/wiki/Het-proces-van-de-website#ons-logo) en onze posts en dergelijke. Ik heb hier veel verschillende ontwerpen voor gemaakt en gekeken naar wat voor mogelijkheden we hadden en wat wij als team dan vervolgens het beste vonden passen bij ons. Als ik bezig was met schetsen van mijn ideeën was ik eigenlijk mijn gedachten aan het tekenen zodat andere mensen het makkelijker kunnen begrijpen. Ik ben ook vaak aan het praten over wat ik aan het maken ben, dan probeer ik bijvoorbeeld bepaalde keuzes uit te leggen zoals waarom ik ons icoon die er zo uit ziet heb gekozen. En luister ik ook goed naar de feedback van mijn teamgenoten, en dit gebruik ik vervolgens weer om mijn werk te verbeteren. 
 
