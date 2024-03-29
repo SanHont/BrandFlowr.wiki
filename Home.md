@@ -23,7 +23,7 @@
 
 ### [Probleemoplossend vermogen](https://github.com/SanHont/BrandFlowr/wiki/Probleemoplossend-vermogen)
 1. [4.4.1]
-2. [4.4.2]
+2. [4.4.2 Gedachten schetsen](https://github.com/SanHont/BrandFlowr/wiki/Probleemoplossend-vermogen#gedachten-schetsen)
 3. [4.4.3]
 
 ### [Lerend vermogen](https://github.com/SanHont/BrandFlowr/wiki/Lerend-vermogen)
