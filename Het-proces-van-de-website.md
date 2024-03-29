@@ -62,7 +62,7 @@ Ik heb tijdens het ontwerpen van ons logo een aantal verschillende ideeën gehad
 ***
 
 ## Bouwen
-Ik ben vrij snel begonnen met het bouwen van de website, ik heb mijn website gebouwd in sveltekit. Ik ben te werk gegaan door meerdere componenten te maken zodat het goed overzichtelijk is 
+Ik ben vrij snel begonnen met het bouwen van de website, ik heb mijn website gebouwd in sveltekit. Ik ben te werk gegaan door meerdere componenten te maken zodat het goed overzichtelijk is. Ik heb met een aantal nieuwe dingen geëxperimenteerd zoals een andere manier van kleuren en ook heb ik voor het eerst gewerkt met gsap. Hier onder staat per component de belangrijkste dingen over hoe ik deze heb opgebouwd.
 
 ### Titel Component
 
@@ -84,3 +84,4 @@ Het is uiteindelijk niet gelukt om het via Strato te doen en ben ik gaan kijken 
 ***
 
 ## Testen
+Ik heb mijn website op een aantal dingen moeten testen. Zoals bijvoorbeeld op toegankelijkheid, kleurencontrast en laadsnelheid. Ik heb hier een aantal testen voor gedaan zoals een tabtest of lichthouse test en ben ik met een colorpicker gaan kijken hoe het contrast is. Ik heb nog wel wat te verbeteren aan de website voordat die helemaal goed is. Ook had ik veel problemen met het online krijgen van de website hiervoor heb ik ook verschillende manieren getest en veel gebeld met klantenservices totdat het uit eindelijk opgelost was. 
