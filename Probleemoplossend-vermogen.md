@@ -1,5 +1,9 @@
 ### Animatie verzoek
+Ik en mijn team genoten waren aan het overleggen wat we precies voor onze website wouden hebben, zei vonden het leuk om voor de titel een goede animatie te hebben. Dus toen ben ik gaan kijken naar een paar mogelijke opties voor onze animatie. Hieruit had ik een paar ideeën bedacht en deze voorgesteld aan mijn team, toen hebben wij er een gekozen om daadwerkelijk te gaan gebruiken en toen ging ik bedenken hoe ik dit het beste kon gaan maken. 
 
+Ik had toen een idee hoe ik dit kon gaan doen en dat was door middel van css, maar ik zou het leuk vinden om mijzelf wat meer uit te dagen dus ik ging over andere manieren nadenken hoe ik dit het beste kon doen en toen heb ik er voor gekozen om hiervoor gsap te gebruiken. Alleen wist ik niet hoe dit moest doen en ben ik gaan zoeken naar hulp, ik heb toen tom en Wesley gevraagd of die mij konden helpen hiermee. Die wisten wel hoe ik met gsap kon werken en hebben mij toen geholpen met de animatie maken.
+
+Toen is het dus gelukt om de animatie te maken en heb ik dit aan mijn teamgenoten laten zien, die waren erg onder de indruk en waren blij met het eind resultaat. Ook heb ik hiervan geleerd hoe ik gsap kan gebruiken en kan ik dat nu dus ook vaker en gemakkelijker in andere projecten toepassen.
 
 ***
 
