@@ -26,7 +26,7 @@ Ook heb ik high-fi schetsen gemaakt in Figma, ik heb hier verschillende maten ge
 #### Breakdown schets
 Ik heb voor mijn desktop ontwerp ook een breakdown schets gemaakt om goed mijn plan van aanpak te bedenken. Op deze manier krijg ik een goed beeld van hoe ik de website kan opbouwen. Ik heb dit alleen gedaan van de desktop versie omdat ik vanaf daar het meeste detail kan uitwerken. En het dan overzichtelijker is voor mij.
 
-<img src="">
+<img src="https://github.com/SanHont/BrandFlowr/assets/112860052/d803a416-417b-40e1-aa32-9a5c436d3bdb">
 
 ### Branding
 
