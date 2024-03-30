@@ -65,6 +65,46 @@ Ik heb tijdens het ontwerpen van ons logo een aantal verschillende ideeën gehad
 Ik ben vrij snel begonnen met het bouwen van de website, ik heb mijn website gebouwd in sveltekit. Ik ben te werk gegaan door meerdere componenten te maken zodat het goed overzichtelijk is. Ik heb met een aantal nieuwe dingen geëxperimenteerd zoals een andere manier van kleuren en ook heb ik voor het eerst gewerkt met gsap. Hier onder staat per component de belangrijkste dingen over hoe ik deze heb opgebouwd.
 
 ### Titel Component
+Voor de titel heb ik voor het eerst gebruik gemaakt met GSAP ik heb dat op deze manier gedaan.
+Ik heb hier gebruik gemaakt van fromTo en dat zorgt er voor dat het element van de ene plaats naar de andere plaats gaat, en in dit geval wou ik dat hebben voor onze animatie.
+
+```js
+import { onMount } from 'svelte';
+
+import { gsap } from 'gsap';
+
+onMount(() => {
+	gsap.fromTo('.brand', { x: -4000 }, { x: 0, duration: 1 });
+	gsap.fromTo('.flowr', { x: 4000 }, { x: 0, duration: 1 });
+});
+```
+
+Verder is de html heel eenvoudig opgebouwd met alleen maar een h1 en een svg binnen een section. Het tweede woord staat wel in een span zodat het onder de ander gezet kan worden, en hebben ze beide een eigen class zodat de animatie gemaakt kon worden.
+
+```html
+<section>
+	<h1><span class="brand">BRAND</span><span class="flowr">FLOWR</span></h1>
+	<img src="assets/wave.svg" alt="" loading="lazy" />
+</section>
+```
+
+Met de css is niet heel veel bijzonders, de h1 heeft een vrij standaard styling en alleen de span heeft een display block zodat het onder het andere woord te staan komt.
+
+```css
+h1 {
+	z-index: 10;
+	font-size: 25rem;
+	font-family: 'Anton', sans-serif;
+	font-weight: 400;
+	font-style: normal;
+	margin-top: -2rem;
+	margin-left: 2rem;
+}
+
+h1 span {
+	display: block;
+}
+```
 
 ### Services Component
 
