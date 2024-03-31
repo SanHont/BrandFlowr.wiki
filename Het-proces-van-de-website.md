@@ -64,6 +64,69 @@ Ik heb tijdens het ontwerpen van ons logo een aantal verschillende ideeën gehad
 ## Bouwen
 Ik ben vrij snel begonnen met het bouwen van de website, ik heb mijn website gebouwd in sveltekit. Ik ben te werk gegaan door meerdere componenten te maken zodat het goed overzichtelijk is. Ik heb met een aantal nieuwe dingen geëxperimenteerd zoals een andere manier van kleuren en ook heb ik voor het eerst gewerkt met gsap. Hier onder staat per component de belangrijkste dingen over hoe ik deze heb opgebouwd.
 
+### Global CSS
+In de global css heb ik variabele aangemaakt voor de kleuren, ook heb ik een kleuren variabele gemaakt voor dark theme.
+```css
+:root {
+	--background-color: oklch(68.78% 0.126 166.89);
+	--text-color: oklch(97.28% 0.005 95.1);
+	--services-text-color: oklch(37.53% 0.026 255.09);
+	--services-background-color: oklch(76.41% 0.127 168.1);
+	--line-color: oklch(81.08% 0.103 170.79);
+	--line-color-transparent: oklch(81.08% 0.103 170.79 / 0%);
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--background-color: oklch(68.78% 0.126 166.89);
+		--text-color: oklch(97.28% 0.005 95.1);
+		--services-text-color: oklch(37.53% 0.026 255.09);
+		--services-background-color: oklch(76.41% 0.127 168.1);
+		--line-color: oklch(81.08% 0.103 170.79);
+		--line-color-transparent: oklch(81.08% 0.103 170.79 / 0%);
+	}
+}
+```
+
+Ik heb ook de fonts ingeladen en daar dan gelijk voor de headings en paragraphs styling aan mee gegeven.
+
+```css
+@import url('https://fonts.googleapis.com/css2?family=Koulen&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+h2,
+h3,
+h4,
+p {
+	font-family: 'Montserrat', sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 700;
+	font-style: normal;
+}
+
+h2 {
+	font-size: 5rem;
+}
+
+h3 {
+	font-size: 2rem;
+}
+
+h4 {
+	font-size: 1.1rem;
+}
+
+h2,
+h3,
+h4 {
+	font-weight: 700;
+}
+
+p {
+	font-weight: 300;
+}
+```
+
 ### Titel Component
 Voor de titel heb ik voor het eerst gebruik gemaakt met GSAP ik heb dat op deze manier gedaan.
 Ik heb hier gebruik gemaakt van fromTo en dat zorgt er voor dat het element van de ene plaats naar de andere plaats gaat, en in dit geval wou ik dat hebben voor onze animatie.
