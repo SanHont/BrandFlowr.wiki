@@ -1,4 +1,6 @@
 ### Zelfstandige kennisverwerving, delen, leren
+Tijdens dit project heb ik wat onderzoek gedaan naar nieuwe dingen, ik ben toen tegengekomen dat er nog andere manieren zijn voor het gebruiken van kleuren in je website. Je kan dus ook nog wat anders dan HEX of RGB, ik heb gekozen om te gaan werken
+
 
 
 ### Kampvuursessie
