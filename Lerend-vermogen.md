@@ -1,4 +1,4 @@
-### Zelfstandige kennisverwerving, delen, leren.
+### Zelfstandige kennisverwerving, delen, leren
 
 
 ### Kampvuursessie
