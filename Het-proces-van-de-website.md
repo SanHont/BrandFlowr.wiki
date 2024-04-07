@@ -170,11 +170,13 @@ h1 span {
 ```
 
 ### Services Component
+In ons service component heb ik 
 
 ### About Us Component
+Ik heb voor de about us sectie een bewegende svg gemaakt deze heb ik op een website laten maken en hierbij ook alles aangepast in onze huisstijl. Verder heb ik niet heel veel bijzonders toegepast tijdens het bouwen van dit component.
 
 ### Footer Component 
-
+Voor het footer component heb ik niet heel veel bijzonders gedaan nog, ik heb een display flex gebruikt om twee onderdelen van elkaar te scheiden en heb ik svg's gelinkt zodat ze naar de social media gaan.
 
 ***
 
