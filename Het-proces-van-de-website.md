@@ -170,7 +170,26 @@ h1 span {
 ```
 
 ### Services Component
-In ons service component heb ik 
+In ons service component heb ik een paar cards gemaakt met daar in de content. Dit heb ik gedaan door 3 divs te maken en door display flex te zetten op het section element hierdoor kwamen de cards netjes naast elkaar. Ik heb in de cards een image met daar onder de titel en daar onder nog een stukje tekst wat het samen vat. De tekst en de titel worden gescheiden door een streep die ik ook heb gemaakt door een div te maken met geen content maar alleen maar styling.
+
+```html
+<div class="card">
+	<img src="" alt="" loading="lazy"/>
+	<h3></h3>
+	<div class="line"></div>
+	<p>
+	</p>
+</div>
+```
+```css
+.line {
+	background-color: var(--line-color);
+	height: 0.3rem;
+	width: 40%;
+	margin: 1rem 0;
+	border-radius: 1rem;
+	}
+```
 
 ### About Us Component
 Ik heb voor de about us sectie een bewegende svg gemaakt deze heb ik op een website laten maken en hierbij ook alles aangepast in onze huisstijl. Verder heb ik niet heel veel bijzonders toegepast tijdens het bouwen van dit component.
