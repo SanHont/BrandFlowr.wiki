@@ -9,7 +9,7 @@ We hebben een GO gekregen voor ons idee en zijn gelijk stappen gaan maken voor o
 Deze week hebben we geen standups gehad aangezien het vakantie was.
 
 ### Week 4
-We hebben het eerste klantgesprek geregeld, hier hebben we veel werk voor voorbereid en we hebben geprobeerd 
+We hebben het eerste klantgesprek geregeld, hier hebben we veel werk voor voorbereid en we hebben geprobeerd om deze klant binnen te halen. Helaas is dat niet gelukt vanwege een budget te kort van de klant zelf. We hebben veel geleerd van dit gesprek en gaan dit ook meenemen naar de volgende gesprekken.
 
 ### Week 5
 
